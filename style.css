@@ -1,0 +1,221 @@
+.body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f0f2f5;
+}
+
+.loginbx{
+    width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+    text-align: center;
+
+}
+
+input{
+    width: 100%;
+    height: 45px;
+    font-size: 16px;
+    padding-left: 15px;
+    padding-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #999;
+}
+
+.loginbtn{
+    width: 180px;
+    height: 50px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    border-radius: 8px;
+}
+
+.loginbtn:hover{
+    background-color: black;
+}
+
+.accound{
+    width: 250px;
+    height: 50px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    border-radius: 8px;
+}
+
+.accound:hover{
+background-color: blue;
+}
+
+.facebook{
+    font-size: 28px;
+    color: blue;
+    padding-top: 20px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: bold;
+    position: relative;
+
+}
+
+
+
+
+body,
+h1,
+h2,
+p {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.main-div {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+#logo {
+    font-size: 56px;
+    color: #0b66ff;
+    padding: 20px 0px;
+}
+
+.signup-form {
+    background-color: white;
+    width: 430px;
+    border-radius: 8px;
+}
+
+.form-heading {
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid#ccc;
+}
+
+h2 {
+    padding-bottom: 7px;
+}
+
+.input-fields {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid#ccc;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.half-width {
+    display: flex;
+    width: 48%;
+
+}
+
+.full-width {
+    display: flex;
+    width: 100%;
+}
+
+label {
+    font-size: 12px;
+    color: #606770;
+    padding-bottom: 10px;
+}
+
+.dob-div {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.quat-width {
+    width: 31%;
+    display: flex;
+}
+
+.gen-div {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.radio-btn {
+    border: 1px solid#ccc;
+    border-radius: 5px;
+    width: 100%;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.radio-label {
+    padding-bottom: 0;
+    font-size: 15px;
+}
+
+.radio-input {
+    margin: 0;
+    width: auto;
+}
+
+small {
+    padding-top: 10px;
+    font-size: 11.7px;
+    color: #777;
+}
+
+a {
+    text-decoration: none;
+}
+
+.button-div {
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.signup-btn {
+    border: 0;
+    background-color: #00a400;
+    color: white;
+    padding: 8px 55px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 500;
+    
+}
+.account-div{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-top: 8px;
+    padding-bottom: 15px;
+}
